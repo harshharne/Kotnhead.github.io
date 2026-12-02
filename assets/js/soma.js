@@ -74,7 +74,8 @@
       const x = (i / 60) * W, k = 1 - ease(i / 60) * .94, w = (H / 2 - 4) * k;
       top.push(`${x.toFixed(1)} ${(mid - w).toFixed(1)}`); bot.unshift(`${x.toFixed(1)} ${(mid + w).toFixed(1)}`);
     }
-    const ticks = Array.from({ length: 7 }, (_, i) => i * (W + 8) / 7 + 3).map(x => `<line x1="${x}" x2="${x}" y1="0" y2="${H}" stroke="rgba(22,22,21,.12)"/><circle cx="${x}" cy="${mid}" r="3" fill="#161615"/>`).join("");
+    const nSteps = $$(".ribbon-steps li").length || 7;
+    const ticks = Array.from({ length: nSteps }, (_, i) => i * (W + 8) / nSteps + 3).map(x => `<line x1="${x}" x2="${x}" y1="0" y2="${H}" stroke="rgba(22,22,21,.12)"/><circle cx="${x}" cy="${mid}" r="3" fill="#161615"/>`).join("");
     const tk = W >= 700 ? ticks : "";
     ribbon.setAttribute("viewBox", `0 0 ${W} ${H}`);
     ribbon.innerHTML = `<defs><linearGradient id="rg" x1="0" x2="1"><stop offset="0" stop-color="#b9dcf1"/><stop offset=".55" stop-color="#e6b8c0"/><stop offset="1" stop-color="#ff5a36"/></linearGradient></defs>
@@ -92,14 +93,16 @@
     svg.innerHTML = `<path d="${d}" fill="none" stroke="#5e5297" stroke-opacity=".5" stroke-width="1"/>`;
   };
 
-  /* F3 burst */
-  const burst = $("#burst");
+  /* Bursts and mind maps */
+  const bursts = $$(".burst");
   const drawBurst = () => {
-    const svg = burst && $(".links", burst); if (!shown(svg)) return;
-    const F = burst.getBoundingClientRect(), c = rel($(".b-core", burst), F);
-    const d = $$(".b-node", burst).map(n => { const e = rel(n, F); return `M${c.cx} ${c.cy}L${e.cx} ${e.cy}`; }).join("");
-    svg.setAttribute("viewBox", `0 0 ${F.width} ${F.height}`);
-    svg.innerHTML = `<path d="${d}" fill="none" stroke="#ff5a36" stroke-opacity=".55" stroke-width="1" stroke-dasharray="3 5"/>`;
+    for (const burst of bursts) {
+      const svg = $(".links", burst); if (!shown(svg)) continue;
+      const F = burst.getBoundingClientRect(), c = rel($(".b-core", burst), F);
+      const d = $$(".b-node", burst).map(n => { const e = rel(n, F); return `M${c.cx} ${c.cy}L${e.cx} ${e.cy}`; }).join("");
+      svg.setAttribute("viewBox", `0 0 ${F.width} ${F.height}`);
+      svg.innerHTML = `<path d="${d}" fill="none" stroke="#ff5a36" stroke-opacity=".55" stroke-width="1" stroke-dasharray="3 5"/>`;
+    }
   };
 
   /* F4 threads */
@@ -135,7 +138,7 @@
 
   const drawAll = () => { drawRibbon(); drawTree(); drawBurst(); drawThreads(); placeReels(reels && reels.classList.contains("in")); };
   const ro = new ResizeObserver(() => { drawAll(); layoutKS(); });
-  for (const el of [ribbon, tree, burst, threads, reels]) if (el) ro.observe(el);
+  for (const el of [ribbon, tree, threads, reels, ...bursts]) if (el) ro.observe(el);
   document.fonts && document.fonts.ready.then(drawAll);
 
   /* Reveal once in view */
