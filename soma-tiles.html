@@ -1,0 +1,491 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Soma Tiles · Harshwardhan Harne</title>
+  <meta name="description" content="Soma Tiles: a spatial system that makes the held breath perceptible to the body, not the mind. A problem-solving case study by Harshwardhan Harne, NID Ahmedabad.">
+  <meta property="og:title" content="Soma Tiles · Harshwardhan Harne">
+  <meta property="og:description" content="Are we living in our body, or just occupying it?">
+  <meta name="theme-color" content="#b9dcf1">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/switzer-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/foundations.css">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <link rel="stylesheet" href="assets/css/soma.css">
+</head>
+<body data-page="project" class="soma-page">
+
+  <header class="site-header page">
+    <div class="brand">
+      <a class="name" href="index.html" aria-label="Harshwardhan Harne, home"><span class="dots-l" data-name>Harshwardhan Harne</span></a>
+    </div>
+    <nav aria-label="Main">
+      <ul class="nav">
+        <li><a class="nav-link" href="work.html" aria-current="page">Work</a></li>
+        <li><a class="nav-link" href="notes.html">Notes</a></li>
+        <li><a class="nav-link" href="playground.html">Playground</a></li>
+        <li><a class="nav-link" href="resume.html">Resume</a></li>
+        <li><a class="nav-link" href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+<main class="soma">
+
+  <!-- ============ HERO: the breath that holds ============ -->
+  <section class="hero" aria-labelledby="t">
+    <div class="glow" aria-hidden="true"><div class="breath" id="breath"></div></div>
+    <div class="hero-top m">
+      <span>Soma Tiles — Design for Human Flourishing</span>
+      <span>Problem solving</span>
+      <span>NID Ahmedabad · 2026</span>
+    </div>
+    <h1 id="t" class="hero-title">
+      <span>Are we living</span>
+      <span class="in">in our body,</span>
+      <span>or just occupying it?</span>
+    </h1>
+    <div class="hero-foot">
+      <p class="readout m" aria-hidden="true"><span class="dot" id="rdot"></span><span id="rtext">breath · in</span></p>
+      <p class="hero-sum">A clip-on pendant listens for the moment breath is held. Five tiles at the edge of the desk answer through air, sound, light, touch and smell. No screen, no score.</p>
+    </div>
+  </section>
+  <p class="index m">(Case study) Index No. 02 &nbsp;—&nbsp; <span>Soma Tiles · a spatial system that tends</span></p>
+
+  <dl class="facts">
+    <div><dt class="m">Course</dt><dd>Design Project 1 · Problem Solving</dd></div>
+    <div><dt class="m">Brief</dt><dd>Design for Human Flourishing</dd></div>
+    <div><dt class="m">Form</dt><dd>A breath pendant, a hub and five sensory tiles</dd></div>
+    <div><dt class="m">Stage</dt><dd>Built and working · lightly tested</dd></div>
+  </dl>
+
+  <nav class="toc scroll m" aria-label="Sections">
+    <a href="#question">Question</a><a href="#narrowing">Narrowing</a><a href="#signal">Signal</a><a href="#research">Research</a><a href="#constraints">Constraints</a><a href="#biofeedback">Biofeedback?</a><a href="#system">System</a><a href="#tending">Tending</a><a href="#open">Open</a>
+  </nav>
+
+  <!-- ============ I. QUESTION ============ -->
+  <section class="part" id="question">
+    <div class="lab m"><span>Part I</span><span>Before knowing</span></div>
+    <div class="body">
+      <h2>It started with a stomach.</h2>
+      <div class="split">
+        <div class="prose">
+          <p>A bloating that wouldn’t go away. The moment I stopped ignoring it, my mind started searching, and it found hepatitis B. Every symptom I read, I had. I got tested. Negative.</p>
+          <p>I sat with that result and waited to feel relieved. The relief didn’t come. The bloating was still there. The unease was still there. The mind had built such a complete story around the signal that one test result couldn’t take it apart.</p>
+          <p class="lead">That gap, between what my body was actually saying and the story my mind had already written over it, is where this project began.</p>
+        </div>
+        <figure class="fig-figure">
+          <img src="assets/projects/soma-tiles/figure.webp" alt="A pale silhouette of a figure dissolving into a soft green field" loading="lazy" width="1000" height="1413">
+          <figcaption class="m">Process book cover</figcaption>
+        </figure>
+      </div>
+
+      <p class="statement">Bodily muteness is not the body going silent. <em>It is us going deaf.</em></p>
+      <p class="prose">We can track sleep in ninety-minute cycles and read blood oxygen off a watch. Yet most of us can’t tell hunger from boredom, or tired from depleted. We have outsourced the reading of our bodies to instruments. The instruments are good. What got lost isn’t the data. It’s the felt sense of what the data points to.</p>
+    </div>
+  </section>
+
+  <!-- Knowing vs sensing: the picture -->
+  <section class="ks" aria-labelledby="ks-t">
+    <div class="ks-half ks-know">
+      <p class="m ks-h">Knowing · propositional</p>
+      <div class="ks-field" id="know" aria-hidden="true"></div>
+      <p class="ks-cap">“My heart rate is elevated.” Cognitive, measurable, external. Confident, complete, leaving nothing open.</p>
+    </div>
+    <div class="ks-half ks-sense">
+      <p class="m ks-h">Sensing · pre-reflective</p>
+      <div class="ks-field" id="sense" aria-hidden="true"></div>
+      <p class="ks-cap">“Something is off.” Bodily, felt, interior. A quality of experience before it has a name. Uncertain, alive, hard to close.</p>
+    </div>
+    <h2 id="ks-t" class="ks-title">The gap is between knowing and sensing. Too much knowing is happening.</h2>
+  </section>
+
+  <section class="part">
+    <div class="lab m"><span>The reframe</span></div>
+    <div class="body">
+      <p class="lead">No data closes this gap, so the project is not education. It is <strong>restoration</strong>: removing the obstruction between a person and knowledge their body already holds.</p>
+      <p class="prose">This isn’t a new problem. It only feels new from inside the culture that made it. Yoga darśana and Āyurveda never needed the word interoception, because they never drew the line that makes the word necessary. Prāṇāyāma treats breath as a channel between what can be controlled and what can’t. The knowledge was never lost. It was made inaccessible, and that is a more hopeful problem.</p>
+    </div>
+  </section>
+
+  <!-- ============ II. NARROWING ============ -->
+  <section class="part" id="narrowing">
+    <div class="lab m"><span>Part II</span><span>Narrowing</span></div>
+    <div class="body">
+      <h2>From everything, to one breath.</h2>
+      <p class="prose">Mind–body disconnect is a wicked problem. Mapping its roots took six domains at once, each feeding the others.</p>
+      <div class="tree">
+        <div><h3 class="m">Biological</h3><p>Chronic stress response · interoceptive atrophy · attentional competition · autonomic dysregulation</p></div>
+        <div><h3 class="m">Philosophical</h3><p>Cartesian split · somatic knowledge devalued · dualism dominates · body as object, not subject</p></div>
+        <div><h3 class="m">Cultural</h3><p>Productivity above rest · wellness as performance · emotional suppression · eroded community feeling</p></div>
+        <div><h3 class="m">Technological</h3><p>The quantified-self trap · screen-mediated experience · interfaces that ignore the body</p></div>
+        <div><h3 class="m">Institutional</h3><p>Studio culture manufactures disconnect · cognitive-only curriculum · industrial-era schooling</p></div>
+        <div><h3 class="m">Environmental</h3><p>Built environments that deny sensation · chronic sensory overload · sensory homogenisation · nature deficit</p></div>
+      </div>
+      <p class="prose">Then, in a review, my guide said almost in passing that interoception and exteroception go hand in hand. The same capacity that lets you feel your own breath lets you feel the bark of a tree. Suddenly every contemporary problem I had been circling had the same root. It was the most alive the inquiry had felt, and the most dangerous moment in it.</p>
+    </div>
+  </section>
+
+  <!-- Funnel picture -->
+  <section class="funnel-wrap" aria-labelledby="fn-t">
+    <h2 id="fn-t" class="sr-only">How the brief narrowed</h2>
+    <div class="funnel" id="funnel">
+      <svg class="funnel-lines" aria-hidden="true"></svg>
+      <div class="fcol">
+        <p class="m fh">Coupling · 7 directions</p>
+        <ul class="couple">
+          <li data-f="a"><b>Ecological alienation</b><span class="m">a second wicked problem</span></li>
+          <li data-f="a"><b>Spatial navigation</b><span class="m">other people, outdoors, other methods</span></li>
+          <li data-f="a"><b>Attention fragmentation</b><span class="m">saturated: screen-time apps</span></li>
+          <li data-f="a"><b>Social belonging</b><span class="m">design site unclear</span></li>
+          <li data-f="a"><b>Food &amp; hunger</b><span class="m">overlaps eating-disorder territory</span></li>
+          <li data-f="a"><b>Sleep &amp; rest</b><span class="m">heavily colonised</span></li>
+          <li data-f="a"><b>Identity &amp; selfhood</b><span class="m">no clear leverage point</span></li>
+        </ul>
+      </div>
+      <div class="fcol fmid">
+        <p class="m fh">Threading · common node</p>
+        <div class="node" data-f="b">
+          <p class="node-t">Interoceptive literacy</p>
+          <p>the body’s capacity to read and interpret its own signals</p>
+          <p class="m tag">context, not brief</p>
+        </div>
+      </div>
+      <div class="fcol">
+        <p class="m fh">Tunnelling · one from each</p>
+        <ul class="tun">
+          <li data-f="c"><span class="m">User group</span><b>Studio-discipline students</b></li>
+          <li data-f="c"><span class="m">Signal</span><b>Screen apnea</b></li>
+          <li data-f="c"><span class="m">Response</span><b>Curiosity, not correction</b></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="part">
+    <div class="lab m"><span>Decision</span><span>No coupling</span></div>
+    <div class="body">
+      <p class="lead">Threading ran every gap in parallel to find where they converged. It found interoceptive literacy, and that felt like the answer. It wasn’t. It was the territory: too vast to design for directly.</p>
+      <blockquote class="pull">“Two wicked problems on one plate is not ambition. It is paralysis dressed up as vision.”</blockquote>
+      <p class="prose">Every coupling either added a second unsolved problem, moved away from the primary signal, or entered a saturated solution space. Coupling looked like richness. But richness that can’t be tested isn’t richness. It’s decoration.</p>
+
+      <h3 class="h3">Tunnelling: three variables, every live option</h3>
+      <div class="scroll">
+        <table class="tunnel">
+          <thead><tr><th>User group</th><th>Signal</th><th>Response</th></tr></thead>
+          <tbody>
+            <tr><td class="pick">Studio-discipline students: design, engineering, architecture</td><td>Shoulder tension</td><td>Behaviour change</td></tr>
+            <tr><td>Urban professionals</td><td>Skin conductance</td><td>Stress reduction</td></tr>
+            <tr><td>Knowledge workers broadly</td><td>Postural collapse</td><td>Productivity improvement</td></tr>
+            <tr><td>People with chronic stress</td><td class="pick">Screen apnea: the involuntary breath-hold under cognitive load</td><td>Wellbeing tracking</td></tr>
+            <tr><td>People with chronic illness</td><td>HRV dip</td><td class="pick">Awareness as curiosity: noticing what the body already does</td></tr>
+            <tr><td>Children in early education</td><td>Peripheral vision collapse</td><td></td></tr>
+            <tr><td>Trauma survivors · disaster-affected zones</td><td>Jaw tension, bruxism</td><td></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="prose">Committing felt like closing a door. Some of the dropped directions were more novel, some more technically interesting. For a few days the specificity felt like shrinking, like ending up with something that mattered to very few people in a very particular situation.</p>
+      <p class="statement">Specificity is not the opposite of significance. <em>It is the condition of it.</em></p>
+    </div>
+  </section>
+
+  <!-- ============ III. SIGNAL ============ -->
+  <section class="part" id="signal">
+    <div class="lab m"><span>Part III</span><span>The signal</span></div>
+    <div class="body">
+      <h2>Screen apnea: a breath held, not felt.</h2>
+      <div class="split sig-split">
+        <div class="prose">
+          <p>In 2007 Linda Stone noticed she held her breath within minutes of sitting at her computer, right after her morning breathing practice. Over the next months she watched and interviewed about 200 people at work; roughly 80% appeared to do the same. She called it email apnea, later screen apnea.</p>
+          <p>It’s an informal observation, not a trial, and I treat it that way. What made it the right signal is everything else: it is involuntary, it needs no diagnosis, and when someone points it out the noticing is immediate and felt. Check yours now.</p>
+          <p>Polyvagal theory explains why it hides. Breath quality is one of the main inputs the nervous system reads to decide between threat and safety. A held breath signals threat, and the threat response numbs the very sensitivity that would notice it.</p>
+        </div>
+        <figure class="loop">
+          <svg viewBox="0 0 560 420" role="img" aria-labelledby="loop-t">
+            <title id="loop-t">A loop: breath-hold leads to a low-grade threat response, which numbs interoceptive sensitivity, which makes the breath-hold harder to notice. The moment of noticing breaks the loop.</title>
+            <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5e5297"/></marker></defs>
+            <circle cx="280" cy="210" r="132" fill="none" stroke="rgba(22,22,21,.14)" stroke-dasharray="2 5"/>
+            <path d="M320.8 84.5 A132 132 0 0 1 405.5 169.2" fill="none" stroke="#5e5297" stroke-width="1.5" marker-end="url(#ar)"/>
+            <path d="M405.5 250.8 A132 132 0 0 1 320.8 335.5" fill="none" stroke="#5e5297" stroke-width="1.5" marker-end="url(#ar)"/>
+            <path d="M239.2 335.5 A132 132 0 0 1 154.5 250.8" fill="none" stroke="#5e5297" stroke-width="1.5" marker-end="url(#ar)"/>
+            <path d="M154.5 169.2 A132 132 0 0 1 239.2 84.5" fill="none" stroke="#ff5a36" stroke-width="1.5" stroke-dasharray="4 4"/>
+            <line x1="176" y1="114" x2="196" y2="128" stroke="#ff5a36" stroke-width="2.4"/>
+            <line x1="182" y1="106" x2="202" y2="120" stroke="#ff5a36" stroke-width="2.4"/>
+            <circle cx="280" cy="78" r="8" fill="#ff5a36"/>
+            <circle cx="412" cy="210" r="6" fill="#161615"/>
+            <circle cx="280" cy="342" r="6" fill="#161615"/>
+            <circle cx="148" cy="210" r="6" fill="#161615"/>
+            <g font-family="Plex Mono, IBM Plex Mono, monospace" font-size="16" fill="#161615">
+              <text x="280" y="50" text-anchor="middle">breath-hold</text>
+              <text x="426" y="206">threat</text><text x="426" y="224">response</text>
+              <text x="280" y="378" text-anchor="middle">numbed sensitivity</text>
+              <text x="134" y="206" text-anchor="end">harder to</text><text x="134" y="224" text-anchor="end">notice</text>
+            </g>
+            <g font-family="Newsreader, Georgia, serif" font-style="italic" font-size="23" fill="#c93d1c">
+              <text x="16" y="88">noticing</text><text x="16" y="114">breaks it</text>
+            </g>
+            <g font-family="Newsreader, Georgia, serif" font-size="19" fill="#474745" text-anchor="middle">
+              <text x="280" y="204">the loop</text><text x="280" y="226">tightens</text>
+            </g>
+          </svg>
+        </figure>
+      </div>
+
+      <h3 class="h3">Three levels of the question</h3>
+      <ol class="hmw">
+        <li><span class="m">Provocative · too large to design for</span><p>How might we restore the body as a legitimate site of intelligence in disciplines that have made cognitive externalisation the only valid form of knowing?</p></li>
+        <li><span class="m">Framing · the inquiry</span><p>How might we make screen apnea perceptible to high-stress discipline students so they develop awareness towards their own body?</p></li>
+        <li class="hmw-now"><span class="m">Design · the brief, after research</span><p>How might we make screen apnea perceptible to studio-based students, without adding another demand to an already overloaded environment, so they develop <em>curiosity</em> towards their own body?</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============ IV. RESEARCH ============ -->
+  <section class="part" id="research">
+    <div class="lab m"><span>Part IV</span><span>Research</span></div>
+    <div class="body">
+      <h2>Listening below language.</h2>
+      <p class="lead">The breath-hold happens before anyone can say “I noticed that.” Surveys ask for opinions; interviews ask for explanations. Both need access to the thing being studied. So the research was phenomenological, out of necessity, not preference.</p>
+      <ol class="methods">
+        <li><span class="m">Me first · 2 weeks</span><b>Somatic journaling</b><p>Logging my own body at every transition before meeting anyone: opening body state, transition catches, end-of-day questions. It gave me a vocabulary to listen with.</p></li>
+        <li><span class="m">6 people · 5 days</span><b>Experience sampling</b><p>A four-field log: time, situation, one body word, breath quality. Minimal on purpose, so the words stay their own.</p></li>
+        <li><span class="m">45 minutes each</span><b>Body maps, then interviews</b><p>Mark where you feel tension, aliveness, absence or numbness. The map came before any question; the interview followed the map, not a script.</p></li>
+        <li><span class="m">Months of it</span><b>Contextual observation</b><p>What bodies do at the start and end of work in the studio, separating what I saw from what I inferred.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="numbers" aria-label="What the logs showed">
+    <div><p class="big">2<span> of 90</span></p><p>log entries where breath was noticed as a live signal, though every entry had a breath field</p></div>
+    <div><p class="big">50+</p><p>entries naming upper-body tension: eyes, head, shoulders, all reported as information</p></div>
+    <p class="m num-src">Experience sampling · 6 participants · 5 days</p>
+  </section>
+
+  <section class="part">
+    <div class="lab m"><span>Finding</span><span>Felt, but miscategorised</span></div>
+    <div class="body">
+      <div class="quotes">
+        <blockquote><p>Body word: alert. Breath: held.</p><cite class="m">V, turning on the shower</cite></blockquote>
+        <blockquote><p>Body word: scared. Breath: held.</p><cite class="m">K, before a design review</cite></blockquote>
+      </div>
+      <p class="lead">The two captures that did appear were exactly where the project predicted. K named it, but she didn’t read it as breath. She read it as fear. <strong>Felt but miscategorised</strong>: that is the design problem in one sentence.</p>
+    </div>
+  </section>
+
+  <section class="maps" aria-label="Participant body maps">
+    <div class="maps-row scroll">
+      <figure><img src="assets/projects/soma-tiles/map-1.webp" alt="Body map in crayon: red at the head, blue shoulders and arm, orange at the sternum labelled impending doom, maybe before a presentation" loading="lazy" width="640" height="1033"></figure>
+      <figure><img src="assets/projects/soma-tiles/map-2.webp" alt="Body map: an orange block over the belly, blue on the arms and legs, circles around the joints" loading="lazy" width="640" height="1014"></figure>
+      <figure><img src="assets/projects/soma-tiles/map-3.webp" alt="Body map with a pink line down the spine, brown shading over one shoulder and handwritten notes about discomfort" loading="lazy" width="640" height="1058"></figure>
+      <figure><img src="assets/projects/soma-tiles/map-4.webp" alt="Body map with red at the head and neck, orange across the shoulders, and notes about headaches and back pain" loading="lazy" width="640" height="1012"></figure>
+    </div>
+    <p class="maps-cap"><span class="m">Body maps · drawn before a word was said</span> The chest, the jaw and the space between the shoulders were filled on almost every map. Hands, feet and lower legs were almost always blank. The body under cognitive load contracts upward.</p>
+  </section>
+
+  <section class="part">
+    <div class="lab m"><span>What research changed</span></div>
+    <div class="body">
+      <dl class="findings">
+        <div><dt>Visible is the wrong register</dt><dd>The breath-hold is already felt, as dread, chest pressure, “impending doom”. It lacks a slot that lets the sensation become readable. The design isn’t revealing a hidden signal. It creates the conditions for the body to read what it is already saying.</dd></div>
+        <div><dt>Three somatic languages</dt><dd>People reported through emotion, through posture and strain, or through inner sensation. Most used one. Five channels aren’t decoration; different bodies hear through different senses.</dd></div>
+        <div><dt>Novelty crosses the threshold</dt><dd>If a log with a dedicated breath field couldn’t surface the breath, a calm peripheral signal may not either. It has to stay strange enough to make you wonder what that was.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- ============ V. CONSTRAINTS ============ -->
+  <section class="part" id="constraints">
+    <div class="lab m"><span>Part V</span><span>Constraints</span></div>
+    <div class="body">
+      <h2>The physics of the solution space.</h2>
+      <p class="lead">Insights open the space. Constraints give it walls. Research produced five, each following from the one before, and each removes a whole class of solutions.</p>
+      <ol class="cons">
+        <li><b>No added cognitive demand.</b> The context is overload. If it needs to be turned on, it is already wrong.</li>
+        <li><b>Must not externalise body knowledge.</b> The problem is externalisation already. No new number to check.</li>
+        <li><b>Peripheral, not central.</b> Perceptible, never demanding. Central would add demand.</li>
+        <li><b>Designed to become unnecessary.</b> The goal is restoration, not dependency.</li>
+        <li><b>Awareness before behaviour.</b> Behaviour follows noticing, not instruction. Designing for awareness is respect.</li>
+      </ol>
+
+      <h3 class="h3">Every direction, held against all five</h3>
+      <div class="scroll">
+        <table class="matrix">
+          <thead><tr><th>Direction</th><th>No demand</th><th>Not externalised</th><th>Peripheral</th><th>Becomes unnecessary</th><th>Awareness first</th><th>Buildable here</th></tr></thead>
+          <tbody>
+            <tr><td>App or dashboard</td><td class="n"><i class="mk n" aria-hidden="true"></i><span class="sr-only">breaks</span></td><td class="n"><i class="mk n" aria-hidden="true"></i><span class="sr-only">breaks</span></td><td class="n"><i class="mk n" aria-hidden="true"></i><span class="sr-only">breaks</span></td><td class="n"><i class="mk n" aria-hidden="true"></i><span class="sr-only">breaks</span></td><td class="p"><i class="mk p" aria-hidden="true"></i><span class="sr-only">partly</span></td><td class="y"><i class="mk y" aria-hidden="true"></i><span class="sr-only">holds</span></td></tr>
+            <tr><td>Guided breathing, reminders</td><td class="n"><i class="mk n" aria-hidden="true"></i><span class="sr-only">breaks</span></td><td class="p"><i class="mk p" aria-hidden="true"></i><span class="sr-only">partly</span></td><td class="n"><i class="mk n" aria-hidden="true"></i><span class="sr-only">breaks</span></td><td class="n"><i class="mk n" aria-hidden="true"></i><span class="sr-only">breaks</span></td><td class="n"><i class="mk n" aria-hidden="true"></i><span class="sr-only">breaks</span></td><td class="y"><i class="mk y" aria-hidden="true"></i><span class="sr-only">holds</span></td></tr>
+            <tr><td>Wearable biofeedback</td><td class="y"><i class="mk y" aria-hidden="true"></i><span class="sr-only">holds</span></td><td class="n"><i class="mk n" aria-hidden="true"></i><span class="sr-only">breaks</span></td><td class="p"><i class="mk p" aria-hidden="true"></i><span class="sr-only">partly</span></td><td class="n"><i class="mk n" aria-hidden="true"></i><span class="sr-only">breaks</span></td><td class="p"><i class="mk p" aria-hidden="true"></i><span class="sr-only">partly</span></td><td class="y"><i class="mk y" aria-hidden="true"></i><span class="sr-only">holds</span></td></tr>
+            <tr><td>Redesign the studio</td><td class="y"><i class="mk y" aria-hidden="true"></i><span class="sr-only">holds</span></td><td class="y"><i class="mk y" aria-hidden="true"></i><span class="sr-only">holds</span></td><td class="y"><i class="mk y" aria-hidden="true"></i><span class="sr-only">holds</span></td><td class="p"><i class="mk p" aria-hidden="true"></i><span class="sr-only">partly</span></td><td class="y"><i class="mk y" aria-hidden="true"></i><span class="sr-only">holds</span></td><td class="n"><i class="mk n" aria-hidden="true"></i><span class="sr-only">breaks</span></td></tr>
+            <tr class="us"><td>Soma Tiles: worn sensor, spatial response</td><td class="y"><i class="mk y" aria-hidden="true"></i><span class="sr-only">holds</span></td><td class="p"><i class="mk p" aria-hidden="true"></i><span class="sr-only">partly</span></td><td class="y"><i class="mk y" aria-hidden="true"></i><span class="sr-only">holds</span></td><td class="p"><i class="mk p" aria-hidden="true"></i><span class="sr-only">partly</span></td><td class="y"><i class="mk y" aria-hidden="true"></i><span class="sr-only">holds</span></td><td class="y"><i class="mk y" aria-hidden="true"></i><span class="sr-only">holds</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note"><i class="mk y"></i> holds &nbsp; <i class="mk p"></i> partly &nbsp; <i class="mk n"></i> breaks. Soma Tiles doesn’t pass cleanly, and saying so is the point: the pendant still reads the breath before the body does, and “becomes unnecessary” is so far a principle, not a built fade-out.</p>
+    </div>
+  </section>
+
+  <section class="part">
+    <div class="lab m"><span>Decision log</span><span>Pivots</span></div>
+    <div class="body">
+      <h2>What changed the brief.</h2>
+      <table class="log stack">
+        <thead><tr><th>Chose</th><th>Over</th><th>Because</th></tr></thead>
+        <tbody>
+          <tr><td>Spatial response, the wearable only senses</td><td><s>Wearable biofeedback</s></td><td>A wearable that feeds back turns felt experience into a processed signal. The wearable responds to a person; the space holds them.</td></tr>
+          <tr><td>Curiosity</td><td><s>Awareness</s></td><td>Awareness has an endpoint and sounds like knowing. Curiosity is a pull, can’t be instructed, and is measured as a trajectory, not a yes or no.</td></tr>
+          <tr><td>Listen for the hold, whenever it happens</td><td><s>Fire at the transition into work</s></td><td>The question changed from <em>when to fire</em> to <em>what to listen for</em>.</td></tr>
+          <tr><td>Rhyme with the breath</td><td><s>Correct it</s></td><td>Correcting would make it a coach. The tiles rhyme with breathing without prescribing a pace.</td></tr>
+          <tr><td>Clip-on at the sternum</td><td><s>Adhesive; a free-hanging pendant</s></td><td>Clipping it on becomes a small threshold ritual. A hanging pendant decouples from the chest wall.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ============ The contradiction ============ -->
+  <section class="part contra" id="biofeedback">
+    <div class="lab m"><span>The hard question</span></div>
+    <div class="body">
+      <h2>Isn’t this just biofeedback?</h2>
+      <p class="lead">A sensor detects a breath-hold and something responds. Structurally, that is a biofeedback loop: the thing I rejected when I chose a spatial response over a wearable one. The difference has to live in the design, not the vocabulary.</p>
+      <div class="kin">
+        <div><span class="m">Breeze · CHI 2018</span><p>A pendant that reads breathing with a motion sensor and feeds it back as light, sound and vibration. Participants deliberately changed their breathing to match the feedback.</p><p class="kin-v">Changes the breath to fit the signal</p></div>
+        <div><span class="m">BrightBeat · MIT Media Lab, 2017</span><p>On-screen rhythms tuned slightly slower than the user’s breath, so breathing slows without being asked.</p><p class="kin-v">Changes the breath without noticing</p></div>
+        <div class="kin-us"><span class="m">Soma Tiles</span><p>Makes the hold perceptible in the room and leaves the breathing alone. What someone does with the noticing is their own business.</p><p class="kin-v">Notices, does not change</p></div>
+      </div>
+      <ul class="moves">
+        <li><b>No number, no display.</b> Nothing to read, check or score. The room changes quality instead.</li>
+        <li><b>Rhyme, not instruction.</b> An asymmetric rhythm, a drift of light, a breath of air. Never a pace to follow.</li>
+        <li><b>Variation by design.</b> The hub varies responses so they never settle into background, or into a cue to obey.</li>
+        <li><b>Built to be put down.</b> Success is the hold noticed with no tile involved.</li>
+      </ul>
+      <p class="prose">What it still costs: for now, a chip notices the hold before the person does. That is the scaffolding’s price, and the reason the scaffolding has to be designed to come down.</p>
+    </div>
+  </section>
+
+  <!-- ============ VI. SYSTEM ============ -->
+  <section class="part" id="system">
+    <div class="lab m"><span>Part VI</span><span>The system</span></div>
+    <div class="body">
+      <h2>The room was always part of the problem.</h2>
+      <p class="prose">Studio spaces are built for cognitive output: flat surfaces, artificial light, chairs that hold one posture for hours. Every decision tells the body it isn’t relevant here. Ilse Crawford’s <em>Sensual Home</em> argued that a room can deaden or enliven the senses. If the environment takes part in the disconnect, it is also where the intervention can live. Not a redesign of the studio, which is outside any project’s reach, but objects at its edge, speaking through the senses the room ignores.</p>
+    </div>
+  </section>
+
+  <section class="dark" aria-labelledby="sig-t">
+    <div class="dark-in">
+      <div class="dark-head">
+        <p class="m">Breathing logic · live</p>
+        <h2 id="sig-t">Detect, decide, respond.</h2>
+      </div>
+      <div class="fig sig"><canvas id="sig" aria-label="A breathing trace oscillates, then flattens into a hold. The system counts the hold, and once it passes a threshold the hub triggers a tile response." role="img"></canvas></div>
+      <ol class="ddr">
+        <li data-k="0"><span class="m">Detect · pendant</span><b>Clip-on at the sternum</b><p>An ICM-42688-P motion sensor on an ESP32-C3 Mini. It doesn’t measure breath rate; it detects the shift from regular to shallow or held. It first checks for chest oscillation and wearer movement, so a pendant lying on a desk is never mistaken for a held breath.</p></li>
+        <li data-k="1"><span class="m">Decide · hub tile</span><b>Study the flatline</b><p>When the signal flattens, the hub counts. Any breath inside the window resets it. Only a sustained hold becomes a trigger, and the hub chooses which tile answers, varying it so nothing becomes routine.</p></li>
+        <li data-k="2"><span class="m">Respond · five tiles</span><b>Rhyme, at the edge</b><p>The tiles answer at the edge of awareness, quietly and without demanding anything.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="tiles" aria-labelledby="tl-t">
+    <h2 id="tl-t" class="sr-only">The five tiles</h2>
+    <img src="assets/projects/soma-tiles/tiles.webp" alt="The five tiles in a row, each with its mark beneath: linen with breeze lines, wood with a speaker grille, clear acrylic with a ring of lights, a pale tile with a raised ripple, terracotta with an opening" loading="lazy" width="2940" height="693">
+    <ul class="tile-list">
+      <li><b>Breeze</b><span>A gentle movement of air the moment a hold is confirmed: a 5015 blower at 20–50% through fabric.</span></li>
+      <li><b>Sound</b><span>An asymmetric LFO: a quality of rhythm in the air, not a metronome.</span></li>
+      <li><b>Light</b><span>Pulses in a drift pattern, organic and alive.</span></li>
+      <li><b>Touch</b><span>An LRA actuator with modulated rhythm patterns, not vibration alerts.</span></li>
+      <li><b>Smell</b><span>A motor-driven spray mechanism.</span></li>
+    </ul>
+    <p class="tiles-cap m">Breeze, sound, light, touch, smell: five senses the studio suppresses</p>
+  </section>
+
+  <figure class="cluster">
+    <img src="assets/projects/soma-tiles/cluster.webp" alt="Line drawing of many triangular tiles scattered across a desk and linked by thin lines, with a small pendant drawing labelled breathing detection" loading="lazy" width="1800" height="1041">
+    <figcaption class="m">The cluster: tiles linked to one hub, fed by one pendant</figcaption>
+  </figure>
+
+  <!-- ============ VII. TENDING ============ -->
+  <section class="part" id="tending">
+    <div class="lab m"><span>Part VII</span><span>Tending</span></div>
+    <div class="body">
+      <h2>Designed to be put down.</h2>
+      <p class="prose">Most technology measures success by engagement: more use, longer sessions, higher retention. Tending logic inverts it. The word comes from care: tending a garden, a wound, a fire. The gardener’s goal isn’t a garden that needs constant intervention. It’s a garden that grows.</p>
+      <p class="prose">The pendant is scaffolding. The tiles are training wheels. When someone starts to notice their own breath-hold without a tile making it perceptible, the system has done its work. The right response then isn’t an upgrade. It’s to put it down.</p>
+      <p class="statement">Success is silence. <em>The system working itself out of a job.</em></p>
+      <h3 class="h3">How I’d know it worked</h3>
+      <dl class="findings two">
+        <div><dt>Language, not sensor readings</dt><dd>Does a participant’s somatic vocabulary grow? Can they describe, at the end, a moment in their body they couldn’t put into words at the start?</dd></div>
+        <div><dt>Noticing without the tile</dt><dd>Tile-prompted noticing is the baseline. Holds caught with no tile involved are the outcome. It’s a measure of the system becoming unnecessary.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- ============ VIII. OPEN ============ -->
+  <section class="part" id="open">
+    <div class="lab m"><span>Part VIII</span><span>What remains open</span></div>
+    <div class="body">
+      <h2>It ends with better questions.</h2>
+      <p class="lead">The tiles exist, the pendant detects, the system responds. The central claim, that making the held breath perceptible creates curiosity rather than one more signal to ignore, has been argued, designed for and tested in a limited way. It hasn’t been proven.</p>
+      <ul class="open">
+        <li><b>Anti-habituation is the least certain part.</b> Every tile is meant to stay slightly unfamiliar, but familiarity is patient. And there’s a tension inside it: feedback that departs from what people expect tends to raise awareness of the device, and with it cognitive load. Variation that defeats habituation may break the first constraint.</li>
+        <li><b>The form is unresolved.</b> Uniform tiles, distinct objects, or modules that clip onto a mug or a lamp and disappear into the desk.</li>
+        <li><b>The fade-out isn’t built.</b> “Designed to become unnecessary” needs a mechanism, not just a principle.</li>
+        <li><b>Next:</b> a six-week probe with design and engineering students at NID. Beyond that, shared workspaces and the home.</li>
+      </ul>
+      <p class="statement">The body was always intelligent. <em>We are only beginning to design as if we believe that.</em></p>
+    </div>
+  </section>
+
+  <section class="part refs">
+    <div class="lab m"><span>Thinking with</span></div>
+    <div class="body">
+      <table class="stack">
+        <thead><tr><th>Question</th><th>Thinking with</th></tr></thead>
+        <tbody>
+          <tr><td>What is the body to experience?</td><td>Merleau-Ponty, <em>Phenomenology of Perception</em> (1945); Varela, Thompson &amp; Rosch, <em>The Embodied Mind</em> (1991)</td></tr>
+          <tr><td>How do you design for felt experience?</td><td>Höök, <em>Designing with the Body</em> (2018); Shusterman, somaesthetics (2008)</td></tr>
+          <tr><td>Is the disconnect real, in the body?</td><td>Porges, polyvagal theory (1994); Mehling et al., MAIA (2012); Damasio, <em>The Feeling of What Happens</em> (1999); Garfinkel &amp; Critchley (2013)</td></tr>
+          <tr><td>Can a room do this, quietly?</td><td>Crawford, <em>Sensual Home</em> (1997); Weiser &amp; Brown, calm technology (1996)</td></tr>
+          <tr><td>What is happening at the screen?</td><td>Linda Stone, email and screen apnea (2008)</td></tr>
+          <tr><td>Who has built near this?</td><td>Frey et al., <em>Breeze</em> (CHI 2018); Ghandeharioun &amp; Picard, <em>BrightBeat</em> (CHI 2017); Morris, Danry &amp; Maes, wearable feedback and awareness (2023)</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+</main>
+
+  <footer class="site-footer page">
+    <div class="grid">
+      <div class="foot-group wide">
+        <h2>Contact</h2>
+        <a class="foot-email" href="mailto:harshwardhan_h@nid.edu">harshwardhan_h@nid.edu</a>
+        <div class="foot-meta">
+          <p>M.Des New Media Design</p>
+          <p>NID Ahmedabad</p>
+        </div>
+      </div>
+      <div class="foot-group">
+        <h2>Social</h2>
+        <a href="https://www.linkedin.com/in/harshwardhan-h-123a101b2" target="_blank" rel="noopener">LinkedIn <span class="arrow arrow-wave" aria-hidden="true"></span></a>
+        <a href="https://github.com/harshharne" target="_blank" rel="noopener">GitHub <span class="arrow arrow-wave" aria-hidden="true"></span></a>
+      </div>
+      <div class="foot-group">
+        <h2>More</h2>
+        <a href="resume.html">Resume</a>
+        <a href="notes.html">Notes</a>
+        <a href="playground.html">Playground</a>
+      </div>
+    </div>
+    <p class="foot-base">© <span data-year>2026</span> Harshwardhan Harne</p>
+  </footer>
+
+  <script src="assets/js/dotfont.js"></script>
+  <script src="assets/js/dots.js"></script>
+  <script src="assets/js/name.js"></script>
+  <script src="assets/js/soma.js"></script>
+  <script>document.querySelectorAll("[data-year]").forEach(el => el.textContent = new Date().getFullYear());</script>
+</body>
+</html>
