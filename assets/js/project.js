@@ -42,6 +42,7 @@
      list      { title, items: [] }
      photos    { items: [{ src, alt, caption, date, r }] }  a row of photos at their own shapes
      sources   { items: [{ label, url }] }
+     document  { src, cover, coverAlt, kicker, title, text, pages: [{ src, alt, label, page }], embed }  a PDF: cover, open/download, page previews, viewer
    Needs content.js and dots.js.
    ===================================================================== */
 (() => {
@@ -120,6 +121,15 @@
     table: b => `<div class="cs-table" style="--cols:${b.head.length}" role="table">
       <div class="cs-tr cs-th" role="row">${b.head.map(h => `<span role="columnheader">${esc(h)}</span>`).join("")}</div>
       ${b.rows.map(r => `<div class="cs-tr" role="row">${b.head.map((h, k) => `<span role="cell" data-h="${esc(h)}">${k === 0 ? `<b>${esc(r[k])}</b>` : esc(r[k] ?? "")}</span>`).join("")}</div>`).join("")}</div>`,
+    document: b => `<div class="cs-doc">
+      <a class="cs-doc-cover" href="${esc(b.src)}" target="_blank" rel="noopener"><img src="${esc(b.cover)}" alt="${esc(b.coverAlt || "")}" loading="lazy"></a>
+      <div class="cs-doc-info">
+        ${b.kicker ? `<span class="cs-kicker">${esc(b.kicker)}</span>` : ""}<h3>${esc(b.title)}</h3>${paras(b.text)}
+        <p class="cs-doc-actions"><a class="link" href="${esc(b.src)}" target="_blank" rel="noopener">Open the PDF ↗</a><a class="link" href="${esc(b.src)}" download>Download</a></p>
+      </div>
+      ${(b.pages || []).length ? `<ul class="cs-doc-pages">${b.pages.map(pg => `<li><a href="${esc(b.src)}#page=${+pg.page}" target="_blank" rel="noopener"><img src="${esc(pg.src)}" alt="${esc(pg.alt || "")}" loading="lazy"><span>${esc(pg.label)} · p. ${+pg.page}</span></a></li>`).join("")}</ul>` : ""}
+      ${b.embed ? `<iframe class="cs-doc-embed" src="${esc(b.src)}#view=FitH" title="${esc(b.title)}" loading="lazy"></iframe>` : ""}
+    </div>`,
     sources: b => `<div class="cs-sources"><h3>Sources</h3><ol>${b.items.map(s => `<li>${s.url ? `<a class="link" href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label)}</a>` : esc(s.label)}</li>`).join("")}</ol></div>`,
   };
   // other scripts can add block types (window.CaseStudyExtra) and wire them up after drawing (window.CaseStudyInit)

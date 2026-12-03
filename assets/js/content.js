@@ -3300,11 +3300,52 @@ window.SITE = {
     },
     {
       "title": "Mind–Body Disconnect",
-      "date": "",
-      "tags": [],
-      "related": "",
+      "date": "2026-11",
+      "tags": [
+        "Process book"
+      ],
+      "related": "soma-tiles",
       "url": "",
-      "body": ""
+      "body": "",
+      "slug": "mind-body-disconnect",
+      "summary": "The process book behind Soma Tiles, as it was submitted.",
+      "blocks": [
+        {
+          "type": "text",
+          "size": "lead",
+          "text": "Are we living in our body, or just occupying it? This is where that question went: from a stomach that wouldn’t settle, through a wicked problem too large to hold, to one breath held at a screen."
+        },
+        {
+          "type": "document",
+          "src": "assets/notes/mind-body-disconnect/soma-tiles-process-book.pdf",
+          "cover": "assets/notes/mind-body-disconnect/page-1.webp",
+          "coverAlt": "Process book cover: a pale figure dissolving into a soft green field, above the line Are we living in our body or just occupying it?",
+          "kicker": "PDF · 39 pages · 6.5 MB",
+          "title": "Soma Tiles: process book",
+          "text": "The full record: the incident, the problem tree, the framing, the research with journals and body maps, the constraints, and the system of pendant, hub and tiles.",
+          "pages": [
+            {
+              "src": "assets/notes/mind-body-disconnect/page-6.webp",
+              "alt": "Spread titled The Incident, two columns of text",
+              "label": "The incident",
+              "page": 6
+            },
+            {
+              "src": "assets/notes/mind-body-disconnect/page-11.webp",
+              "alt": "Spread titled Things underneath the rock, layered notes beside a photo of a rock on a plinth",
+              "label": "Things underneath the rock",
+              "page": 11
+            },
+            {
+              "src": "assets/notes/mind-body-disconnect/page-29.webp",
+              "alt": "Spread titled Body Mapping and Interviews, four participant body maps in a row",
+              "label": "Body mapping and interviews",
+              "page": 29
+            }
+          ],
+          "embed": true
+        }
+      ]
     }
   ],
   "playground": [
